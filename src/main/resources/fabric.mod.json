@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "gui",
+  "version": "1.0.0",
+  "name": "GUI 测试模组",
+  "description": "由 EMC ModKit 生成的模组",
+  "authors": ["EMC"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/gui/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.gui.GUIMod"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
